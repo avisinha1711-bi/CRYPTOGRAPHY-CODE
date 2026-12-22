@@ -1,20 +1,12 @@
-# A basic test encryption code with the public key of 19 and 99
+# A basic test encryption and decryption code with the public key of m and n
 For finding private key 
 ---
 
 1. Let x be the private key;
-2. x*19 ≡ 1 (mod (φ99))
+2. x*m ≡ 1 (mod (φn))
 
-3. φ(p) = p-1 (if p is coprime)
-4. φ(p) = (a-1)(b-1) (whereas a and b are factors and p was not coprime)
----
-In the given case 
----
-5. φ(99) = (11-1)(9-1) = 80
-6. so;
-x*19 ≡ 1 (mod 80)
-7. so private key is 59
----
+3. φ(n) = n-1 (if p is coprime)
+4. φ(n) = (a-1)(b-1) (whereas a and b are factors and p was not coprime)
+5. In case of φ(n) be l then 
+6. So the alloted number power l mod n gives the number and can match with alloted alphabet.
 
-so now;
-any alphabet power 59 modulo 99 gives the encrypted code
